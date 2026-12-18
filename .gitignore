@@ -1,0 +1,12 @@
+# repo นี้เป็น public: เก็บเฉพาะ "ระบบ" (กฎ, เครื่องมือ)
+# เนื้อหาห้องสมุด (articles/, luangpor/, faq/, source/, notes/) เก็บแยกใน repo ส่วนตัว (.git-content) ห้ามขึ้น repo นี้
+# ใช้แบบ allowlist: กันทุกอย่างไว้ก่อน แล้วเปิดเฉพาะไฟล์ที่ต้องการ
+/*
+!/.gitignore
+!/README.md
+!/CLAUDE.md
+!/AI-RULES.md
+!/.env.example
+!/tools/
+__pycache__/
+*.pyc
